@@ -7,9 +7,15 @@ tags:
 ---
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Td9NtZbr14I?si=Ytvv9cn51GXZaq_f" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+
+
+感谢Ops World大佬分享
+
+原视频<https://www.youtube.com/watch?v=Td9NtZbr14I&t=129s>
+
+原文链接<https://blog.ywsj.eu.org/2026/12/muse-hysteria2.html>[](https://www.youtube.com/watch?v=Td9NtZbr14I&t=129s)
+
 以前搭节点，要自己登录服务器、敲命令、改配置、开防火墙，折腾半天还容易出错。现在换个玩法：买一台 VPS，把信息交给 Muse，剩下的它全包了。整个过程就三步。
-
-
 
 准备：先给 Muse 打开 SSH 出站权限
 
@@ -99,7 +105,5 @@ VPS IP：203.0.113.88
 - 每个节点都帮我从外部实测是否可用，三个都通了再交付
 - 最后生成一个统一订阅链接，里面包含全部节点（FlClash 订阅 + 通用订阅，带 AUTO 自动选速），再附每个节点的单节点链接和二维码；订阅文件名用「国家汉字+国家简称+协议」命名（如泰国TH-三协议.yaml，单协议如日本JP-Hysteria2.yaml），不要用随机数字，导入客户端后配置名一目了然。
 ```
-
-
 
 搭完后把统一订阅链接导入 FlClash（配置 → + → URL），三个节点会一起出现。日常用 Hysteria2 跑速度，遇到 UDP 不通或不稳定的网络，就切到 VLESS + Reality 或 Trojan。
